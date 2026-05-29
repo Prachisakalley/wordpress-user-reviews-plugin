@@ -1,0 +1,87 @@
+.user-review-form {
+    max-width: 750px;
+    margin: 50px auto;
+    padding: 35px;
+    background: #ffffff;
+    border-radius: 20px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.08);
+}
+
+.user-review-form h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 32px;
+    font-weight: 700;
+    color: #111827;
+}
+
+.user-review-form p {
+    margin-bottom: 20px;
+}
+
+.user-review-form label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #374151;
+}
+
+.user-review-form input,
+.user-review-form textarea,
+.user-review-form select {
+    width: 100%;
+    padding: 14px 18px;
+    border: 2px solid #e5e7eb;
+    border-radius: 12px;
+    font-size: 15px;
+    background: #f9fafb;
+    transition: all .3s ease;
+    box-sizing: border-box;
+}
+
+.user-review-form input:focus,
+.user-review-form textarea:focus,
+.user-review-form select:focus {
+    outline: none;
+    border-color: #6366f1;
+    background: #fff;
+    box-shadow: 0 0 0 5px rgba(99,102,241,.15);
+}
+
+.user-review-form textarea {
+    min-height: 140px;
+    resize: vertical;
+}
+
+.user-review-form input[type="submit"] {
+    width: 100%;
+    border: none;
+    padding: 16px;
+    border-radius: 12px;
+    background: linear-gradient(
+        135deg,
+        #6366f1,
+        #8b5cf6
+    );
+    color: white;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all .3s ease;
+}
+
+.user-review-form input[type="submit"]:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 25px rgba(99,102,241,.3);
+}
+
+.review-success-message {
+    margin-bottom: 25px;
+    padding: 15px 20px;
+    border-radius: 12px;
+    background: #dcfce7;
+    color: #166534;
+    border: 1px solid #86efac;
+    font-weight: 600;
+}

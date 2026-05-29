@@ -1,0 +1,7 @@
+{
+    "apiVersion": 2,
+    "name": "user-reviews/block",
+    "title": "User Reviews Block",
+    "category": "widgets",
+    "icon": "star-filled"
+}
